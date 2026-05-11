@@ -25,25 +25,25 @@ Dataset Used: https://www.kaggle.com/datasets/iamsouravbanerjee/customer-shoppin
 
 *   **Gender Split:** The dataset shows a specific breakdown of Male vs. Female shoppers, influencing category preferences.
     *   *Question answered:* Does gender significantly impact the volume of purchases?
-    *   *(Insert Screenshot: Gender count plot)*
-*   **Geographic Trends:** Customer density is mapped across various locations to identify high-reach regions.
-    *   *(Insert Screenshot: Location distribution bar chart)*
+    <img width="2342" height="1002" alt="image" src="https://github.com/user-attachments/assets/165d739c-4254-4bef-b574-e489881e1a12" />
+
 
 ### 2. Product & Category Performance
 *   **Category Popularity:** Analysis of "Clothing", "Footwear", "Outerwear", and "Accessories".
     *   *Question answered:* Which product categories drive the most traffic, and does this vary by gender?
-    *   *(Insert Screenshot: Category vs. Gender count plot)*
-*   **Revenue Contribution:** The script calculates the mean and total purchase amounts per category.
-    *   *(Insert Screenshot: Average purchase amount by category)*
+    <img width="575" height="422" alt="image" src="https://github.com/user-attachments/assets/544d4dac-898c-4fb6-9e53-303703393dbb" />
+
 *   **Product Specifics:** Identification of the most frequently purchased items, sizes, and colors.
-    *   *(Insert Screenshot: Item/Color/Size count plots)*
+    
+
 
 ### 3. Purchase Behavior & Preferences
 *   **Payment & Shipping:** Credit Cards and PayPal are analyzed against other methods. Shipping preferences (Standard, Next Day, etc.) are also evaluated.
     *   *Question answered:* What is the most preferred payment method? Does shipping type affect customer satisfaction (ratings)?
-    *   *(Insert Screenshot: Payment Method & Shipping Type distribution)*
+    <img width="561" height="471" alt="image" src="https://github.com/user-attachments/assets/eb561529-ae12-4f59-b1e8-b8bd953cfcdf" />
+    
 *   **Purchase Frequency:** Insights into how often customers return (Weekly, Monthly, Annually, etc.).
-    *   *(Insert Screenshot: Frequency of Purchases count plot)*
+    <img width="562" height="525" alt="image" src="https://github.com/user-attachments/assets/04ac20ad-9300-4626-a776-08ca80636d53" />
 
 ### 4. Impact of Incentives & Subscriptions
 *   **Subscription Status:** Segmented analysis for "Subscribed" users reveals their specific item preferences and payment habits.
@@ -55,17 +55,9 @@ Dataset Used: https://www.kaggle.com/datasets/iamsouravbanerjee/customer-shoppin
 ### 5. Customer Satisfaction (Review Ratings)
 *   **Average Ratings:** Products are ranked by their average review ratings to identify quality issues or high-performing lines.
     *   *Question answered:* Which category receives the highest customer satisfaction?
-    *   *(Insert Screenshot: Review Rating distribution or Category ratings)*
+      <img width="485" height="478" alt="image" src="https://github.com/user-attachments/assets/84189c28-9268-4c6d-b1b5-c70192e07d1f" />
 
-### 6. Seasonal Trends
-*   **Seasonal Spending:** The analysis explores how "Purchase Amount" fluctuates between Spring, Summer, Fall, and Winter.
-    *   *Question answered:* Which season sees the highest consumer spending, and which categories dominate each season?
-    *   *(Insert Screenshot: Seasonal purchase behavior/Category count by season)*
 
-### 7. Statistical Correlations
-*   A correlation matrix examines the relationship between Age, Purchase Amount, Review Rating, and Previous Purchases.
-    *   *Key Insight:* Identifying if older customers spend more or if higher frequency correlates with better ratings.
-    *   *(Insert Screenshot: Correlation Heatmap)*
 
 ---
 
