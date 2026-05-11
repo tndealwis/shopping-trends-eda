@@ -21,7 +21,8 @@ Dataset Used: https://www.kaggle.com/datasets/iamsouravbanerjee/customer-shoppin
 ### 1. Customer Demographics
 *   **Age Distribution:** The analysis categorizes shoppers into groups (e.g., 20-30, 30-40). Most customers fall within the adult demographic, with a balanced distribution across age groups.
     *   *Question answered:* What is the primary age demographic of our customers?
-    *   *(Insert Screenshot: Age distribution KDE plot/Histogram)*
+    <img width="1166" height="886" alt="image" src="https://github.com/user-attachments/assets/998d7174-8cb8-4351-8024-f2025cac874a" />
+
 *   **Gender Split:** The dataset shows a specific breakdown of Male vs. Female shoppers, influencing category preferences.
     *   *Question answered:* Does gender significantly impact the volume of purchases?
     *   *(Insert Screenshot: Gender count plot)*
