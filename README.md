@@ -48,9 +48,9 @@ Dataset Used: https://www.kaggle.com/datasets/iamsouravbanerjee/customer-shoppin
 ### 4. Impact of Incentives & Subscriptions
 *   **Subscription Status:** Segmented analysis for "Subscribed" users reveals their specific item preferences and payment habits.
     *   *Question answered:* Are subscribers more likely to use promo codes or buy specific categories?
-    *   *(Insert Screenshot: Subscribed users' item/payment preferences)*
+
 *   **Discounts & Promos:** Evaluation of whether applying a discount or promo code significantly increases the average transaction value.
-    *   *(Insert Screenshot: Discount/Promo impact on purchase amount)*
+ 
 
 ### 5. Customer Satisfaction (Review Ratings)
 *   **Average Ratings:** Products are ranked by their average review ratings to identify quality issues or high-performing lines.
